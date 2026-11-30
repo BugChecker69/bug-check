@@ -4,20 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>第8回：「第3子1,000万円給付案」に見る逆選択と不正受給誘発バグ | バグチェック</title>
-    <style>
-        :root { --bg-color: #ffffff; --text-color: #1a1a1a; --accent-color: #d32f2f; --border-color: #e0e0e0; }
-        body { font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.8; color: var(--text-color); max-width: 800px; margin: 0 auto; padding: 40px 20px; }
-        header { border-bottom: 1px solid var(--border-color); margin-bottom: 30px; padding-bottom: 10px; }
-        .back-link { text-decoration: none; color: #666; font-size: 0.9rem; }
-        h1 { font-size: 1.5rem; margin-top: 20px; }
-        .log-meta { font-family: monospace; font-size: 0.85rem; color: #888; margin-bottom: 30px; }
-        h2 { font-size: 1.1rem; border-left: 4px solid var(--accent-color); padding-left: 15px; margin-bottom: 15px; background: #fdfdfd; }
-        .fact-box, .inference-box, .commentary-box { padding: 20px; border: 1px solid #eee; margin-bottom: 30px; }
-        .inference-box p { margin: 10px 0; }
-        .q-line { font-weight: bold; color: var(--accent-color); }
-        .commentary-box { font-style: italic; background-color: #fff9f9; border: 1px dashed var(--accent-color); }
-        footer { margin-top: 60px; border-top: 1px solid var(--border-color); padding-top: 20px; font-size: 0.8rem; text-align: center; color: #999; }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -29,7 +16,7 @@
 
 <section>
     <h2>【事実：FACT】</h2>
-    <div class="fact-box">
+    <div class="log-box fact-box">
         <ul>
             <li><strong>提言案の骨子：</strong>2026年11月27日、自民党の人口戦略本部は、少子化対策の政府提言案として「第3子以降の出産に対する子ども1人あたり1,000万円規模の給付・サービス」および司令塔機能としての「人口戦略庁（仮称）」の創設などを盛り込んだ。</li>
             <li><strong>給付金制度の過去事例：</strong>過去の各種給付金や児童手当においては、海外居住の扶養親族を利用した不正受給や、離婚・再婚・養子縁組等の戸籍操作による受給枠の悪用が度々問題化し、制度厳格化を余儀なくされた経緯がある。</li>
@@ -40,7 +27,7 @@
 
 <section>
     <h2>【推論：INFERENCE】</h2>
-    <div class="inference-box">
+    <div class="log-box inference-box">
         <p class="q-line">Q：なぜ「第3子以降に1,000万円」という巨額インセンティブの設計が、社会システムの欠陥（バグ）を引き起こすのか？</p>
         <p><strong>A：給付単価が極端に高額かつ特定の条件（第3子以降）に偏っているため、経済合理性の観点から「教育投資能力の低い層への多子化の偏り（逆選択）」と「組織的な不正受給の採算ライン突破」を同時に誘発するから。</strong></p>
         <hr>
@@ -50,13 +37,16 @@
 
 <section>
     <h2>【バカチェック：COMMENTARY】</h2>
-    <div class="commentary-box">
+    <div class="log-box commentary-box">
         <p>「数さえ増えればいい」という単線的なKPI（重要業績評価指標）を掲げると、システムは必ず意図しない方向へ暴走する。</p>
         <p>穴の開いたバケツ（未婚化と第1子の壁）を修理せず、蛇口から1,000万円という高圧の札束を流し込めば、真っ先に集まるのは「水を必要とする健全な家庭」ではなく「穴から漏れ出る金を狙うハイエナ（詐欺グループ）」と「目先の金に飛びつく余裕のない層」だ。</p>
         <p>将来の納税者を育てるはずの予算で、将来の社会保障受給者と犯罪インセンティブを量産し、さらにそれを管理するための「新しい庁」まで作るというのだから、政策立案のアルゴリズム自体に致命的なメモリリークが起きている。</p>
     </div>
 </section>
 
-<footer>&copy; 2026 Bug Check Audit Logs.</footer>
+<footer>
+    &copy; 2026 Bug Check Audit Logs.
+</footer>
+
 </body>
 </html>

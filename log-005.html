@@ -4,20 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>第5回：平和という名の承認欲求 | バグチェック</title>
-    <style>
-        :root { --bg-color: #ffffff; --text-color: #1a1a1a; --accent-color: #d32f2f; --border-color: #e0e0e0; }
-        body { font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.8; color: var(--text-color); max-width: 800px; margin: 0 auto; padding: 40px 20px; }
-        header { border-bottom: 1px solid var(--border-color); margin-bottom: 30px; padding-bottom: 10px; }
-        .back-link { text-decoration: none; color: #666; font-size: 0.9rem; }
-        h1 { font-size: 1.5rem; margin-top: 20px; }
-        .log-meta { font-family: monospace; font-size: 0.85rem; color: #888; margin-bottom: 30px; }
-        h2 { font-size: 1.1rem; border-left: 4px solid var(--accent-color); padding-left: 15px; margin-bottom: 15px; background: #fdfdfd; }
-        .fact-box, .inference-box, .commentary-box { padding: 20px; border: 1px solid #eee; margin-bottom: 30px; }
-        .inference-box p { margin: 10px 0; }
-        .q-line { font-weight: bold; color: var(--accent-color); }
-        .commentary-box { font-style: italic; background-color: #fff9f9; border: 1px dashed var(--accent-color); }
-        footer { margin-top: 60px; border-top: 1px solid var(--border-color); padding-top: 20px; font-size: 0.8rem; text-align: center; color: #999; }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -29,7 +16,7 @@
 
 <section>
     <h2>【事実：FACT】</h2>
-    <div class="fact-box">
+    <div class="log-box fact-box">
         <ul>
             <li><strong>ノーベル平和賞への固執：</strong>特定の外交取引の対価として、ノーベル平和賞の受賞を公然と要求する振る舞い。</li>
             <li><strong>専制的な統治スタイル：</strong>チェック機能を回避し、SNSや大統領令を用いた独断的な意思決定を優先。</li>
@@ -40,7 +27,7 @@
 
 <section>
     <h2>【推論：INFERENCE】</h2>
-    <div class="inference-box">
+    <div class="log-box inference-box">
         <p class="q-line">Q：なぜ「平和」とは対局にいる破壊者が、平和賞を欲しがるのか？</p>
         <p><strong>A：自分の強引な破壊活動を「正しいプロセスだった」と世界に認めさせるための、究極の免罪符にするため。</strong></p>
         <hr>
@@ -50,11 +37,14 @@
 
 <section>
     <h2>【バカチェック：COMMENTARY】</h2>
-    <div class="commentary-box">
+    <div class="log-box commentary-box">
         <p>火炎放射器で暴れ回った後、「火を消したから防火賞をくれ」と叫ぶ。その火種を撒き、消火器のホースを切った張本人が自分であることに気づかない鈍感さは、もはや喜劇を通り越してシステムの致命的なエラー（失笑）である。彼にとっての平和とは、単に「自分に逆らう者がいなくなった静寂」のことなのだろう。</p>
     </div>
 </section>
 
-<footer>&copy; 2026 Bug Check Audit Logs.</footer>
+<footer>
+    &copy; 2026 Bug Check Audit Logs.
+</footer>
+
 </body>
 </html>
